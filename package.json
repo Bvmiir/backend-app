@@ -1,0 +1,28 @@
+{
+  "name": "big-front-realtime",
+  "version": "5.0.0",
+  "private": true,
+  "description": "Big-front AI multimodal et temps réel",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "big-front",
+    "ai",
+    "chatbot",
+    "realtime",
+    "vision",
+    "voice"
+  ],
+  "author": "BEN CHARIF Ben Amir Abdou",
+  "license": "MIT",
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1",
+    "openai": "^6.33.0"
+  }
+}
